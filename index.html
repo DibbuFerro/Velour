@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELOUR | Tu intimidad, tu arte</title>
+  <meta name="description" content="Lencería femenina de diseño. Prendas íntimas de alta calidad para la mujer que se atreve a ser extraordinaria.">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Raleway:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══════════════════════ PRELOADER ══════════════════════ -->
+  <div id="preloader">
+    <div class="pre-blobs">
+      <div class="pre-blob pre-blob-1"></div>
+      <div class="pre-blob pre-blob-2"></div>
+    </div>
+    <div class="pre-wrap">
+      <div class="pre-logo">VELOUR</div>
+      <div class="pre-bar"><span class="pre-bar-fill"></span></div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════ CURSORS ══════════════════════ -->
+  <div class="cur-dot"  id="curDot"></div>
+  <div class="cur-ring" id="curRing"></div>
+
+  <!-- ══════════════════════ NAVBAR ══════════════════════ -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="nav">
+    <div class="container-fluid px-4 px-lg-5">
+      <a class="navbar-brand nav-logo" href="#">VELOUR</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="ham">
+          <span></span><span></span><span></span>
+        </span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="#coleccion">Colección</a></li>
+          <li class="nav-item"><a class="nav-link" href="#categorias">Categorías</a></li>
+          <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="#" class="nav-ico"><i class="far fa-heart"></i></a>
+          <a href="#" class="nav-ico"><i class="fas fa-shopping-bag"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════ HERO ══════════════════════ -->
+  <section class="hero" id="inicio">
+
+    <!-- Animated blobs -->
+    <div class="hero-blobs">
+      <div class="hblob hblob-1"></div>
+      <div class="hblob hblob-2"></div>
+      <div class="hblob hblob-3"></div>
+    </div>
+
+    <div class="hero-grid">
+      <!-- LEFT: content -->
+      <div class="hero-left">
+        <span class="hero-eyebrow rv-up" data-d="0">Nueva Temporada 2025</span>
+
+        <h1 class="hero-title rv-up" data-d="0.15">
+          Tu intimidad,<br>
+          <span class="g-text">tu arte</span>
+        </h1>
+
+        <p class="hero-subtitle rv-up" data-d="0.3">
+          Lencería de diseño para la mujer que se atreve
+          a ser extraordinaria. Prendas que acarician tu piel
+          y despiertan tu confianza.
+        </p>
+
+        <div class="hero-cta rv-up" data-d="0.45">
+          <a href="#coleccion" class="btn-glow">Ver Colección</a>
+          <a href="#nosotros"  class="btn-ghost">Nuestra Historia</a>
+        </div>
+
+        <div class="hero-chips rv-up" data-d="0.6">
+          <span class="hero-chip">✦ Diseño Exclusivo</span>
+          <span class="hero-chip">Talles XS–XL</span>
+          <span class="hero-chip">Envíos Express</span>
+          <span class="hero-chip">Telas Premium</span>
+        </div>
+      </div>
+
+      <!-- RIGHT: image -->
+      <div class="hero-right rv-right" data-d="0.2">
+        <div class="hero-img-frame">
+          <img
+            src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=900&auto=format&fit=crop&q=85"
+            alt="Mujer elegante"
+          >
+          <div class="hero-img-veil"></div>
+        </div>
+
+        <!-- Floating badges -->
+        <div class="h-badge h-badge-1">
+          ✦ Nueva Colección
+        </div>
+        <div class="h-badge h-badge-2">
+          <span class="badge-num">10K+</span>
+          <small>Clientas felices</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="hero-scroll-hint">
+      <span>SCROLL</span>
+      <div class="scroll-mouse"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ TICKER ══════════════════════ -->
+  <div class="ticker">
+    <div class="ticker-track">
+      <span>NUEVA COLECCIÓN 2025</span><span class="tdot">◆</span>
+      <span>TELAS PREMIUM</span><span class="tdot">◆</span>
+      <span>DISEÑO EXCLUSIVO</span><span class="tdot">◆</span>
+      <span>ENVÍOS EXPRESS</span><span class="tdot">◆</span>
+      <span>TALLES XS — XL</span><span class="tdot">◆</span>
+      <span>MODA CON PROPÓSITO</span><span class="tdot">◆</span>
+      <span>NUEVA COLECCIÓN 2025</span><span class="tdot">◆</span>
+      <span>TELAS PREMIUM</span><span class="tdot">◆</span>
+      <span>DISEÑO EXCLUSIVO</span><span class="tdot">◆</span>
+      <span>ENVÍOS EXPRESS</span><span class="tdot">◆</span>
+      <span>TALLES XS — XL</span><span class="tdot">◆</span>
+      <span>MODA CON PROPÓSITO</span><span class="tdot">◆</span>
+    </div>
+  </div>
+
+  <!-- ══════════════════════ COLLECTION ══════════════════════ -->
+  <section class="collection" id="coleccion">
+    <div class="container-fluid px-4 px-lg-5">
+      <div class="s-head text-center">
+        <span class="s-tag rv-up">DESCUBRÍ</span>
+        <h2 class="s-title rv-up">Nueva Colección</h2>
+        <p class="s-sub rv-up">Prendas íntimas diseñadas para hacerte sentir extraordinaria cada día</p>
+      </div>
+
+      <div class="products-grid">
+
+        <!-- Card 1 -->
+        <div class="p-card rv-up" data-d="0">
+          <div class="p-img">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=600&auto=format&fit=crop&q=80" alt="Conjunto Soir">
+            <div class="p-hover-layer">
+              <button class="p-btn-see">Ver Detalles</button>
+              <button class="p-btn-wish"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="p-badge-tag">NUEVO</div>
+          </div>
+          <div class="p-info">
+            <span class="p-cat">Conjuntos · Encaje</span>
+            <h3 class="p-name">Conjunto Soir</h3>
+            <div class="p-price">$74.990</div>
+          </div>
+        </div>
+
+        <!-- Card 2 — tall -->
+        <div class="p-card p-tall rv-up" data-d="0.1">
+          <div class="p-img">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&auto=format&fit=crop&q=80" alt="Body Lumière">
+            <div class="p-hover-layer">
+              <button class="p-btn-see">Ver Detalles</button>
+              <button class="p-btn-wish"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="p-badge-tag sale">−25%</div>
+          </div>
+          <div class="p-info">
+            <span class="p-cat">Bodies · Satin</span>
+            <h3 class="p-name">Body Lumière</h3>
+            <div class="p-price">
+              <span class="p-old">$89.000</span>
+              <span class="p-new">$66.750</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="p-card rv-up" data-d="0.2">
+          <div class="p-img">
+            <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600&auto=format&fit=crop&q=80" alt="Set Velvet">
+            <div class="p-hover-layer">
+              <button class="p-btn-see">Ver Detalles</button>
+              <button class="p-btn-wish"><i class="far fa-heart"></i></button>
+            </div>
+            <div class="p-badge-tag">HOT</div>
+          </div>
+          <div class="p-info">
+            <span class="p-cat">Pijamas · Terciopelo</span>
+            <h3 class="p-name">Set Velvet Dream</h3>
+            <div class="p-price">$59.900</div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="p-card rv-up" data-d="0.3">
+          <div class="p-img">
+            <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&auto=format&fit=crop&q=80" alt="Conjunto Rose">
+            <div class="p-hover-layer">
+              <button class="p-btn-see">Ver Detalles</button>
+              <button class="p-btn-wish"><i class="far fa-heart"></i></button>
+            </div>
+          </div>
+          <div class="p-info">
+            <span class="p-cat">Conjuntos · Loungewear</span>
+            <h3 class="p-name">Conjunto Rose Gold</h3>
+            <div class="p-price">$82.400</div>
+          </div>
+        </div>
+
+      </div><!-- /products-grid -->
+
+      <div class="text-center mt-5 pt-2">
+        <a href="#" class="btn-dark">Explorar Toda la Colección</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ WAVE ══════════════════════ -->
+  <div class="wave-div">
+    <svg viewBox="0 0 1440 70" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="height:70px">
+      <path d="M0,35 C240,70 480,0 720,35 C960,70 1200,0 1440,35 L1440,70 L0,70 Z" fill="#2a2d43"/>
+    </svg>
+  </div>
+
+  <!-- ══════════════════════ FEATURE ══════════════════════ -->
+  <section class="feature">
+    <div class="feature-bg-blob"></div>
+    <div class="feature-grid">
+      <div class="feature-img-side rv-left">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=900&auto=format&fit=crop&q=80" alt="Boutique Velour">
+        <div class="feature-img-veil"></div>
+      </div>
+      <div class="feature-body rv-right">
+        <span class="s-tag">NUESTRA ESENCIA</span>
+        <h2 class="feature-title">
+          Sentite <span class="g-text">extraordinaria</span><br>
+          desde adentro
+        </h2>
+        <p class="feature-desc">
+          Cada pieza de Velour está diseñada con una obsesión por el detalle. Bordados artesanales, encajes importados y satenes que abrazan tu cuerpo con suavidad y elegancia. Porque la confianza empieza con lo que llevás más cerca de tu piel.
+        </p>
+        <div class="feature-pills">
+          <span class="f-pill">Encaje Chantilly</span>
+          <span class="f-pill">Satén Premium</span>
+          <span class="f-pill">Microfibra Soft</span>
+          <span class="f-pill">Terciopelo</span>
+          <span class="f-pill">Algodón Pima</span>
+        </div>
+        <a href="#coleccion" class="btn-glow">Ver Colección</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wave bottom of feature -->
+  <div class="wave-div" style="transform:rotate(180deg)">
+    <svg viewBox="0 0 1440 70" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" style="height:70px">
+      <path d="M0,35 C240,70 480,0 720,35 C960,70 1200,0 1440,35 L1440,70 L0,70 Z" fill="#2a2d43"/>
+    </svg>
+  </div>
+
+  <!-- ══════════════════════ CATEGORIES ══════════════════════ -->
+  <section class="categories" id="categorias">
+    <div class="container-fluid px-4 px-lg-5">
+      <div class="s-head text-center">
+        <span class="s-tag rv-up">EXPLORÁ</span>
+        <h2 class="s-title rv-up">Nuestras Categorías</h2>
+      </div>
+
+      <div class="cat-grid">
+
+        <div class="cat-card rv-scale" data-d="0">
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=700&auto=format&fit=crop&q=80" alt="Conjuntos">
+          <div class="cat-veil">
+            <div class="cat-body">
+              <h3>Conjuntos</h3>
+              <span>86 modelos</span>
+              <a href="#" class="cat-link">Explorar</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="cat-card rv-scale" data-d="0.12">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=700&auto=format&fit=crop&q=80" alt="Bodies">
+          <div class="cat-veil">
+            <div class="cat-body">
+              <h3>Bodies</h3>
+              <span>54 modelos</span>
+              <a href="#" class="cat-link">Explorar</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="cat-card rv-scale" data-d="0.24">
+          <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=700&auto=format&fit=crop&q=80" alt="Pijamas">
+          <div class="cat-veil">
+            <div class="cat-body">
+              <h3>Pijamas</h3>
+              <span>67 modelos</span>
+              <a href="#" class="cat-link">Explorar</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ ABOUT ══════════════════════ -->
+  <section class="about" id="nosotros">
+    <div class="about-blob ab-blob-1"></div>
+    <div class="about-blob ab-blob-2"></div>
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <div class="col-lg-5">
+          <div class="about-img-frame rv-left">
+            <div class="about-img-main">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700&auto=format&fit=crop&q=80" alt="Velour brand">
+            </div>
+            <div class="about-img-accent">
+              <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=300&auto=format&fit=crop&q=80" alt="Detalle">
+            </div>
+            <div class="about-pill">
+              <strong>8</strong>
+              <small>Años<br>de Pasión</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="about-body rv-right">
+            <span class="s-tag on-dark">NUESTRA HISTORIA</span>
+            <h2 class="s-title on-dark">
+              Nació de un sueño:<br>
+              <span class="g-text">vestir tu confianza</span>
+            </h2>
+            <p class="about-text">
+              Velour nació en 2017 con una sola certeza: que una mujer que se siente bien en su ropa interior se siente bien en el mundo. Creamos prendas que combinan diseño atrevido con una comodidad que dura todo el día.
+            </p>
+            <p class="about-text">
+              Cada colección es el resultado de meses de trabajo artesanal: seleccionamos las mejores telas de Europa y Asia, trabajamos con bordadoras locales y diseñamos cada detalle para que se ajuste perfectamente a tu cuerpo.
+            </p>
+            <div class="about-vals">
+              <div class="av-item">
+                <div class="av-ico"><i class="fas fa-star"></i></div>
+                <div>
+                  <strong>Calidad sin Compromiso</strong>
+                  <span>Telas importadas y confección artesanal en cada prenda</span>
+                </div>
+              </div>
+              <div class="av-item">
+                <div class="av-ico"><i class="fas fa-heart"></i></div>
+                <div>
+                  <strong>Diseño con Propósito</strong>
+                  <span>Cada corte pensado para realzar y abrazar tu cuerpo</span>
+                </div>
+              </div>
+              <div class="av-item">
+                <div class="av-ico"><i class="fas fa-leaf"></i></div>
+                <div>
+                  <strong>Moda Responsable</strong>
+                  <span>Producción local, telas certificadas, packaging sustentable</span>
+                </div>
+              </div>
+            </div>
+            <a href="#contacto" class="btn-glow">Visitá el Local</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ TESTIMONIALS ══════════════════════ -->
+  <section class="testimonials">
+    <div class="test-bg-glow"></div>
+    <div class="container">
+      <div class="s-head text-center on-dark">
+        <span class="s-tag rv-up">OPINIONES</span>
+        <h2 class="s-title rv-up">Ellas ya lo vivieron</h2>
+      </div>
+      <div class="test-grid">
+
+        <div class="t-card rv-up" data-d="0">
+          <div class="t-quote">"</div>
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">"Los conjuntos de Velour son una obra de arte. El encaje es delicadísimo y la calidad es notablemente superior a todo lo que encontré antes. Mi nueva marca favorita, sin dudas."</p>
+          <div class="t-author">
+            <div class="t-avatar">
+              <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&auto=format&fit=crop&q=80" alt="Valentina">
+            </div>
+            <div>
+              <strong>Valentina Ríos</strong>
+              <span>Clienta desde 2022</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="t-card rv-up" data-d="0.15">
+          <div class="t-quote">"</div>
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">"El body Lumière es lo más cómodo y elegante que tengo. Lo uso tanto como ropa interior como para salir. La atención al cliente es excepcional, me ayudaron a elegir el talle perfecto."</p>
+          <div class="t-author">
+            <div class="t-avatar">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&auto=format&fit=crop&q=80" alt="Camila">
+            </div>
+            <div>
+              <strong>Camila Torres</strong>
+              <span>Clienta desde 2021</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="t-card rv-up" data-d="0.3">
+          <div class="t-quote">"</div>
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">"Regalé el Set Velvet a mi mamá y quedó enamorada. El packaging es precioso y la calidad supera las expectativas. Definitivamente vuelvo a comprar para regalar y para mí."</p>
+          <div class="t-author">
+            <div class="t-avatar">
+              <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=100&auto=format&fit=crop&q=80" alt="Luciana">
+            </div>
+            <div>
+              <strong>Luciana Méndez</strong>
+              <span>Clienta desde 2023</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ GALLERY ══════════════════════ -->
+  <section class="gallery">
+    <div class="gallery-head text-center">
+      <span class="s-tag rv-up">SEGUINOS</span>
+      <h2 class="s-title rv-up">@velour.oficial</h2>
+    </div>
+    <div class="gal-grid">
+      <div class="gal-cell" style="background-image:url('https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=400&auto=format&fit=crop')">
+        <div class="gal-veil"><i class="fab fa-instagram"></i></div>
+      </div>
+      <div class="gal-cell" style="background-image:url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&auto=format&fit=crop')">
+        <div class="gal-veil"><i class="fab fa-instagram"></i></div>
+      </div>
+      <div class="gal-cell" style="background-image:url('https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=400&auto=format&fit=crop')">
+        <div class="gal-veil"><i class="fab fa-instagram"></i></div>
+      </div>
+      <div class="gal-cell" style="background-image:url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400&auto=format&fit=crop')">
+        <div class="gal-veil"><i class="fab fa-instagram"></i></div>
+      </div>
+      <div class="gal-cell" style="background-image:url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&auto=format&fit=crop')">
+        <div class="gal-veil"><i class="fab fa-instagram"></i></div>
+      </div>
+      <div class="gal-cell" style="background-image:url('https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&auto=format&fit=crop')">
+        <div class="gal-veil"><i class="fab fa-instagram"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ NEWSLETTER ══════════════════════ -->
+  <section class="newsletter">
+    <div class="nl-blob nl-blob-1"></div>
+    <div class="nl-blob nl-blob-2"></div>
+    <div class="container">
+      <div class="nl-wrap rv-up">
+        <span class="s-tag">EXCLUSIVO</span>
+        <h2 class="nl-title">
+          Accedé primero a las<br>
+          <span class="g-text">nuevas colecciones</span>
+        </h2>
+        <p>Suscribite y recibí 15% de descuento en tu primera compra + acceso a preventas exclusivas</p>
+        <form class="nl-form" onsubmit="return false">
+          <input type="email" class="nl-input" placeholder="Tu correo electrónico" required>
+          <button type="submit" class="nl-btn">SUSCRIBIRME</button>
+        </form>
+        <span class="nl-note">Sin spam. Cancelás cuando quieras. Comprometidos con tu privacidad.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ CONTACT ══════════════════════ -->
+  <section class="contact" id="contacto">
+    <div class="container">
+      <div class="s-head text-center">
+        <span class="s-tag rv-up">VISITANOS</span>
+        <h2 class="s-title rv-up">Encontranos</h2>
+      </div>
+      <div class="row g-5">
+
+        <div class="col-lg-4">
+          <div class="ci-list rv-left">
+            <div class="ci-item">
+              <div class="ci-ico"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <strong>Showroom</strong>
+                <span>Palermo Soho, Buenos Aires<br>Honduras 4875, Local 3</span>
+              </div>
+            </div>
+            <div class="ci-item">
+              <div class="ci-ico"><i class="fas fa-clock"></i></div>
+              <div>
+                <strong>Horarios</strong>
+                <span>Mar–Sáb: 11:00 – 20:00<br>Dom: 13:00 – 18:00</span>
+              </div>
+            </div>
+            <div class="ci-item">
+              <div class="ci-ico"><i class="fab fa-whatsapp"></i></div>
+              <div>
+                <strong>WhatsApp</strong>
+                <span>+54 9 11 2345-6789</span>
+              </div>
+            </div>
+            <div class="ci-item">
+              <div class="ci-ico"><i class="fas fa-envelope"></i></div>
+              <div>
+                <strong>Email</strong>
+                <span>hola@velour.com.ar</span>
+              </div>
+            </div>
+            <div class="socials">
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+              <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-8">
+          <div class="cform-box rv-right">
+            <form onsubmit="return false">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <div class="fg"><input type="text" placeholder="Tu nombre" required></div>
+                </div>
+                <div class="col-md-6">
+                  <div class="fg"><input type="email" placeholder="Tu email" required></div>
+                </div>
+                <div class="col-12">
+                  <div class="fg"><input type="text" placeholder="Asunto (ej: consulta sobre talles)"></div>
+                </div>
+                <div class="col-12">
+                  <div class="fg"><textarea rows="5" placeholder="Tu mensaje..." required></textarea></div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn-glow">ENVIAR MENSAJE</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ FOOTER ══════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="f-logo">VELOUR</div>
+          <p>Tu intimidad, tu arte.<br>Lencería que te define.</p>
+        </div>
+        <div class="f-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#coleccion">Colección</a></li>
+            <li><a href="#categorias">Categorías</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h4>Ayuda</h4>
+          <ul>
+            <li><a href="#">Guía de talles</a></li>
+            <li><a href="#">Cambios y devoluciones</a></li>
+            <li><a href="#">Cuidado de las prendas</a></li>
+            <li><a href="#">Envíos</a></li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h4>Redes</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">Pinterest</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Velour. Todos los derechos reservados.</span>
+        <span>Hecho con ♡ en Buenos Aires</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════ WHATSAPP ══════════════════════ -->
+  <div class="wa-wrap">
+    <div class="wa-pulse"></div>
+    <div class="wa-ring"></div>
+    <a href="https://wa.me/5491123456789?text=Hola!%20Quisiera%20consultar%20sobre%20la%20colección%20de%20Velour%20✨"
+       class="wa-btn" target="_blank" rel="noopener" aria-label="WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+    <div class="wa-tooltip">¡Escribinos, te asesoramos! ✦</div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    /* ── PRELOADER ── */
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        document.getElementById('preloader').classList.add('gone');
+        setTimeout(triggerHeroReveal, 200);
+      }, 2100);
+    });
+
+    function triggerHeroReveal() {
+      document.querySelectorAll('.hero .rv-up, .hero .rv-right').forEach(el => {
+        const d = parseFloat(el.dataset.d || 0) * 1000;
+        setTimeout(() => el.classList.add('vis'), d);
+      });
+    }
+
+    /* ── CUSTOM CURSOR ── */
+    const dot  = document.getElementById('curDot');
+    const ring = document.getElementById('curRing');
+    let mx=0, my=0, rx=0, ry=0;
+
+    document.addEventListener('mousemove', e => { mx=e.clientX; my=e.clientY; });
+
+    (function animCursor() {
+      rx += (mx - rx) * 0.13;
+      ry += (my - ry) * 0.13;
+      dot.style.left  = mx + 'px';
+      dot.style.top   = my + 'px';
+      ring.style.left = rx + 'px';
+      ring.style.top  = ry + 'px';
+      requestAnimationFrame(animCursor);
+    })();
+
+    document.querySelectorAll('a, button, .p-card, .cat-card, .gal-cell, .t-card').forEach(el => {
+      el.addEventListener('mouseenter', () => { dot.classList.add('hov'); ring.classList.add('hov'); });
+      el.addEventListener('mouseleave', () => { dot.classList.remove('hov'); ring.classList.remove('hov'); });
+    });
+
+    /* ── NAVBAR SCROLL ── */
+    const navEl = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      navEl.classList.toggle('scrolled', window.scrollY > 80);
+    }, { passive: true });
+
+    /* ── PARALLAX HERO BLOBS (subtle) ── */
+    window.addEventListener('scroll', () => {
+      const sy = window.scrollY;
+      if (sy < window.innerHeight) {
+        document.querySelector('.hblob-1').style.transform =
+          `translateY(${sy * 0.12}px) scale(1)`;
+        document.querySelector('.hblob-2').style.transform =
+          `translateY(${sy * -0.08}px) scale(1)`;
+      }
+    }, { passive: true });
+
+    /* ── INTERSECTION OBSERVER (scroll reveal) ── */
+    const rvObs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const delay = parseFloat(el.dataset.d || 0) * 1000;
+        setTimeout(() => el.classList.add('vis'), delay);
+        rvObs.unobserve(el);
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll(
+      '.rv-up:not(.hero .rv-up), .rv-left, .rv-right:not(.hero .rv-right), .rv-scale'
+    ).forEach(el => rvObs.observe(el));
+
+    /* ── SMOOTH SCROLL ── */
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const t = document.querySelector(a.getAttribute('href'));
+        if (t) { e.preventDefault(); t.scrollIntoView({ behavior:'smooth', block:'start' }); }
+      });
+    });
+  </script>
+</body>
+</html>
